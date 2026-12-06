@@ -17,4 +17,4 @@ jobs:
     if: ${{ github.event.repository.fork == false }}
 
     name: Validate
-    uses: ./.github/workflows/reusable-validate.yml
+    uses: $/.github/workflows/reusable-validate.yml
