@@ -16,4 +16,4 @@ jobs:
       contents: read # To clone the repo.
 
     name: Validate
-    uses: ./.github/workflows/reusable-validate.yml
+    uses: $/.github/workflows/reusable-validate.yml
